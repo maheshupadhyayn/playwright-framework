@@ -1,0 +1,8 @@
+// playwright.config.js
+const { defineConfig } = require('@playwright/test');
+
+module.exports = defineConfig({
+  testDir: 'knowledgeware/tests',
+  reporter: [['line'], ['allure-playwright']],
+  use: { headless: true },
+});
